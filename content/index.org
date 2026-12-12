@@ -1,4 +1,13 @@
-#+title: Website
+#+title: Your Name
+#+description: Personal website — mathematics, programming, and Orthodox Christian philosophy.
 
-* Overview
-Sup
+Hello! I write about mathematics, programming, and Orthodox Christian
+philosophy.
+
+* About me
+A few sentences about who you are and what you do.
+
+* Elsewhere
+- [[file:blog/index.org][Blog]] — articles and essays
+- [[file:projects/index.org][Projects]] — things I've built
+- [[file:cv.org][CV]] — education and experience

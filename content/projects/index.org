@@ -1,0 +1,5 @@
+#+title: Projects
+#+description: Portfolio of projects
+
+* [[file:example-project.org][Example project]]
+One-line summary of what it is and why it's interesting.

@@ -1,0 +1,96 @@
+/* ---------- Base ---------- */
+:root {
+  --fg: #222;
+  --bg: #fdfcf9;
+  --muted: #666;
+  --accent: #7a1f1f;
+  --code-bg: #f3f1ec;
+  --border: #e2ded5;
+  --serif: "EB Garamond", "Noto Serif", Georgia, serif;
+  --mono: "JetBrains Mono", "Fira Code", ui-monospace, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fg: #ddd;
+    --bg: #1b1a18;
+    --muted: #999;
+    --accent: #e08a7a;
+    --code-bg: #26241f;
+    --border: #3a372f;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { font-size: 19px; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--serif);
+  line-height: 1.6;
+}
+
+#preamble, #content, #postamble {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* ---------- Navigation ---------- */
+.site-nav {
+  display: flex;
+  gap: 1.25rem;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--border);
+  font-variant: small-caps;
+  letter-spacing: 0.03em;
+}
+.site-nav a { color: var(--fg); text-decoration: none; }
+.site-nav a:hover { color: var(--accent); }
+
+/* ---------- Typography ---------- */
+h1.title { font-size: 2rem; margin: 2rem 0 0.25rem; }
+h2 { margin-top: 2.2rem; }
+a { color: var(--accent); }
+blockquote {
+  margin: 1.5rem 0;
+  padding-left: 1rem;
+  border-left: 3px solid var(--accent);
+  font-style: italic;
+}
+dl dt { font-weight: bold; }
+
+.post-meta, #postamble { color: var(--muted); font-size: 0.9rem; }
+#postamble { padding-top: 1rem; padding-bottom: 2rem; border-top: 1px solid var(--border); margin-top: 3rem; }
+
+/* ---------- Code ---------- */
+pre, code { font-family: var(--mono); font-size: 0.85em; }
+code { background: var(--code-bg); padding: 0.1em 0.3em; border-radius: 3px; }
+pre.src, pre.example {
+  background: var(--code-bg);
+  padding: 0.9rem 1rem;
+  overflow-x: auto;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+}
+/* htmlize faces — regenerate with M-x org-html-htmlize-generate-css for
+   colours matching your Emacs theme. */
+.org-keyword       { color: #8a3b8f; }
+.org-function-name { color: #1f5aa6; }
+.org-string        { color: #2f7a3a; }
+.org-comment, .org-comment-delimiter { color: var(--muted); font-style: italic; }
+.org-builtin       { color: #a65e1f; }
+.org-type          { color: #1f7a7a; }
+.org-constant      { color: #a61f4a; }
+.org-variable-name { color: #6a4fa6; }
+
+/* ---------- Maths & footnotes ---------- */
+mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; }
+#footnotes { margin-top: 3rem; font-size: 0.9rem; }
+h2.footnotes { font-size: 1.1rem; }
+
+/* ---------- Images ---------- */
+img { max-width: 100%; height: auto; }

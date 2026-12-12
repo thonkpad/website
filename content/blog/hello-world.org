@@ -1,0 +1,30 @@
+#+title: Hello, world
+#+date: <2026-12-12>
+#+filetags: :maths:programming:orthodoxy:
+#+description: First post — a quick tour of what this blog can render.
+
+This is an example post showing the features the build supports. Delete
+it once you've written your first real article.
+
+* Mathematics
+Inline maths like $e^{i\pi} + 1 = 0$ and display maths:
+
+\[
+\sum_{n=1}^{\infty} \frac{1}{n^2} = \frac{\pi^2}{6}
+\]
+
+* Programming
+#+begin_src emacs-lisp
+(defun fib (n)
+  (if (< n 2) n
+    (+ (fib (- n 1)) (fib (- n 2)))))
+#+end_src
+
+* Philosophy
+#+begin_quote
+Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος.
+#+end_quote
+
+Footnotes work well for citations.[fn:1]
+
+[fn:1] John 1:1.

@@ -1,0 +1,12 @@
+#+title: Example project
+#+description: Short summary of the project
+
+- Source :: https://example.com/your/repo
+- Stack :: Language, libraries
+- Status :: Active / finished
+
+* Overview
+What the project does and the problem it solves.
+
+* Highlights
+Interesting design decisions, screenshots (=[[file:/img/screenshot.png]]=), results.

@@ -1,0 +1,20 @@
+#+title: Curriculum Vitae
+#+description: CV
+
+# Optional: put a PDF export at static/cv.pdf and uncomment:
+# [[file:/cv.pdf][Download as PDF]]
+
+* Education
+** Degree, Institution  /(YYYY–YYYY)/
+- Thesis / focus / honours
+
+* Experience
+** Role, Organisation  /(YYYY–present)/
+- What you did and achieved
+
+* Skills
+- Languages :: ...
+- Tools :: ...
+
+* Publications & talks
+- ...
