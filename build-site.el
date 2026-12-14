@@ -38,6 +38,7 @@
           "<a href=\"/blog/\">Blog</a>"
           "<a href=\"/projects/\">Projects</a>"
           "<a href=\"/cv.html\">CV</a>"
+          "<a href=\"/library.html\">Library</a>"
           "</nav>")
   "Navigation bar inserted at the top of every page.")
 
