@@ -5,15 +5,17 @@
 # [[file:/cv.pdf][Download as PDF]]
 
 * Education
-** Degree, Institution  /(YYYY–YYYY)/
+** BS in Computer Science, Asia Pacific College  /(2019–2024)/
 - Thesis / focus / honours
 
 * Experience
-** Role, Organisation  /(YYYY–present)/
+** SWE Intern, Amdocs  /(2024)/
 - What you did and achieved
 
+** Freelance Programmer /(2025-present)
+
 * Skills
-- Languages :: ...
+- Languages :: Haskell, OCaml
 - Tools :: ...
 
 * Publications & talks
