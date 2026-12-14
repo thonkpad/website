@@ -1,0 +1,24 @@
+#+title: Library
+#+description: Books I've read or am currently reading.
+
+* Finished reading
+None, I'm a chud procrastinator.
+
+* Currently reading
+- Fyodor Dostoevsky :: /The Brothers Karamazov/
+- Plato :: /The Republic/
+- Protopresbyter Michael Pomazansky :: /Orthodox Dogmatic Theology: A Concise Exposition/
+- Alexander Granin :: /Functional Design and Architecture/
+
+* Want to read
+- St. Athanasius the Great :: /On the Incarnation/
+- Pavel Florensky ::
+  - /Iconostasis/
+  - /The Pillar and Ground of the Truth/
+- Christos Yannaras ::
+  - /The Freedom of Morality/
+  - /Postmodern Metaphysics/
+- Fr. Seraphim Rose ::
+  - /Nihilism: The Root of the Revolution of the Modern Age/
+  - /Orthodoxy and the Religion of the Future/
+  - /God's Revelation to the Human Heart/
