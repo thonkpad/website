@@ -1,0 +1,6 @@
+#+title: website
+
+My personal website that I'm working on. Still deciding on a name for it.
+I'm going to deploy it to Cloudflare Pages.
+
+Made using just org-mode and ox-publish on Emacs. Who tf needs a static site generator?
