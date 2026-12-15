@@ -1,9 +1,6 @@
 #+title: Library
 #+description: Books I've read or am currently reading.
 
-* Finished reading
-None, I'm a chud procrastinator.
-
 * Currently reading
 - Fyodor Dostoevsky :: /The Brothers Karamazov/
 - Plato :: /The Republic/
@@ -22,3 +19,6 @@ None, I'm a chud procrastinator.
   - /Nihilism: The Root of the Revolution of the Modern Age/
   - /Orthodoxy and the Religion of the Future/
   - /God's Revelation to the Human Heart/
+
+* Finished reading
+None, I'm a chud procrastinator.
