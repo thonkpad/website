@@ -7,7 +7,7 @@ Hello! I do stuff.
 A few sentences about who you are and what you do.
 
 * Elsewhere
-- [[file:blog/index.org][Blog]] — articles and essays
+- [[file:journal/index.org][Journal]] — I write about things here
 - [[file:projects/index.org][Projects]] — things I've built
 - [[file:cv.org][CV]] — education and experience
 - [[file:library.org][Library]] - books I've read or currently reading

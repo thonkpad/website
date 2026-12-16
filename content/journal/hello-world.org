@@ -1,7 +1,7 @@
 #+title: Hello, world
 #+date: <2026-12-12>
 #+filetags: :maths:programming:orthodoxy:
-#+description: First post — a quick tour of what this blog can render.
+#+description: First post — a quick tour of what this journal can render.
 
 This is an example post showing the features the build supports. Delete
 it once you've written your first real article.

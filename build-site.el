@@ -35,7 +35,7 @@
 (defvar my/nav
   (concat "<nav class=\"site-nav\">"
           "<a href=\"/\">Home</a>"
-          "<a href=\"/blog/\">Blog</a>"
+          "<a href=\"/journal/\">Journal</a>"
           "<a href=\"/projects/\">Projects</a>"
           "<a href=\"/cv.html\">CV</a>"
           "<a href=\"/library.html\">Library</a>"
@@ -43,16 +43,16 @@
   "Navigation bar inserted at the top of every page.")
 
 (defun my/post-footer (info)
-  "Blog post footer showing the #+date from INFO; empty if there is none."
+  "Journal entry footer showing the #+date from INFO; empty if there is none."
   (let ((date (org-export-get-date info "%B %-d, %Y")))
     (if date
         (format "<p class=\"post-meta\">Published %s</p>" date)
       "")))
 
-;;; Blog index
+;;; Journal index
 
-(defun my/blog-sitemap-entry (entry style project)
-  "Format a blog index ENTRY as \"DATE — TITLE\"."
+(defun my/journal-sitemap-entry (entry style project)
+  "Format a journal index ENTRY as \"DATE — TITLE\"."
   (if (directory-name-p entry)
       (org-publish-sitemap-default-entry entry style project)
     (format "%s — [[file:%s][%s]]"
@@ -60,10 +60,18 @@
             entry
             (org-publish-find-title entry project))))
 
-(defun my/blog-sitemap (title list)
-  "Render the blog index page with TITLE from LIST of entries."
+(defvar my/journal-intro (expand-file-name "content/journal-intro.org")
+  "Org file whose contents appear above the entry list on the journal index.")
+
+(defun my/journal-sitemap (title list)
+  "Render the journal index page with TITLE from LIST of entries.
+The contents of `my/journal-intro', if it exists, go above the list."
   (concat "#+title: " title "\n"
           "#+options: title:t\n\n"
+          (when (file-exists-p my/journal-intro)
+            (with-temp-buffer
+              (insert-file-contents my/journal-intro)
+              (concat (string-trim (buffer-string)) "\n\n")))
           (org-list-to-org list)))
 
 ;;; Projects
@@ -88,22 +96,23 @@ and the exporter would resolve differently."
        (my/html-component "pages"
          :base-directory "./content"
          :publishing-directory "./public"
+         :exclude "journal-intro\\.org"  ; included in the journal index instead
          :recursive nil)
 
        (my/html-component "projects"
          :base-directory "./content/projects"
          :publishing-directory "./public/projects")
 
-       (my/html-component "blog"
-         :base-directory "./content/blog"
-         :publishing-directory "./public/blog"
+       (my/html-component "journal"
+         :base-directory "./content/journal"
+         :publishing-directory "./public/journal"
          :with-latex t                  ; MathJax for $..$ and \[..\]
          :auto-sitemap t
          :sitemap-filename "index.org"
-         :sitemap-title "Blog"
+         :sitemap-title "Journal"
          :sitemap-sort-files 'anti-chronologically
-         :sitemap-format-entry #'my/blog-sitemap-entry
-         :sitemap-function #'my/blog-sitemap
+         :sitemap-format-entry #'my/journal-sitemap-entry
+         :sitemap-function #'my/journal-sitemap
          :html-postamble #'my/post-footer)
 
        '("static"
@@ -113,7 +122,7 @@ and the exporter would resolve differently."
          :recursive t
          :publishing-function org-publish-attachment)
 
-       '("site" :components ("pages" "projects" "blog" "static"))))
+       '("site" :components ("pages" "projects" "journal" "static"))))
 
 (org-publish "site" t)
 
