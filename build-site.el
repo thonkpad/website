@@ -6,6 +6,11 @@
 
 (require 'package)
 (setq package-user-dir (expand-file-name ".packages")
+      ;; `package-initialize' loads ~/.emacs.d/package-quickstart.el when it
+      ;; exists (even under -Q), activating your personal packages instead of
+      ;; ours.  Point it at a file inside the repo's package dir instead.
+      package-quickstart-file (expand-file-name "package-quickstart.el"
+                                                package-user-dir)
       package-archives '(("gnu"   . "https://elpa.gnu.org/packages/")
                          ("melpa" . "https://melpa.org/packages/")))
 (package-initialize)
