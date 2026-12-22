@@ -1,4 +1,4 @@
-#+title: Your Name
+#+title: Welcome
 #+description: Personal website — mathematics, programming, and Orthodox Christian philosophy.
 
 Hello! I do stuff.
