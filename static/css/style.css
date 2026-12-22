@@ -96,3 +96,7 @@ h2.footnotes { font-size: 1.1rem; }
 
 /* ---------- Images ---------- */
 img { max-width: 100%; height: auto; }
+
+.figure-number { display: none; }
+
+figure { text-align: center; }
