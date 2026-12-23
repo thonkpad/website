@@ -38,14 +38,15 @@
 ;;; Shared fragments
 
 (defvar my/nav
-  (concat "<nav class=\"site-nav\">"
+  (concat "<div class=\"site-title\"><a href=\"/\">Hypostatic Type</a></div>"
+          "<nav class=\"site-nav\">"
           "<a href=\"/\">Home</a>"
           "<a href=\"/journal/\">Journal</a>"
           "<a href=\"/projects/\">Projects</a>"
           "<a href=\"/cv.html\">CV</a>"
           "<a href=\"/library.html\">Library</a>"
           "</nav>")
-  "Navigation bar inserted at the top of every page.")
+  "Site title and navigation bar inserted at the top of every page.")
 
 (defun my/post-footer (info)
   "Journal entry footer showing the #+date from INFO; empty if there is none."
