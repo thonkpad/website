@@ -1,3 +1,33 @@
+/* ---------- Fonts ---------- */
+@font-face {
+  font-family: "Gentium";
+  src: url("/fonts/Gentium-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Gentium";
+  src: url("/fonts/Gentium-Italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Gentium";
+  src: url("/fonts/Gentium-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Gentium";
+  src: url("/fonts/Gentium-BoldItalic.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
 /* ---------- Base ---------- */
 :root {
   --fg: #222;
@@ -6,8 +36,8 @@
   --accent: #7a1f1f;
   --code-bg: #f3f1ec;
   --border: #e2ded5;
-  --serif: "EB Garamond", "Noto Serif", Georgia, serif;
-  --mono: "JetBrains Mono", "Fira Code", ui-monospace, monospace;
+  --serif: "Gentium", "Noto Serif", Georgia, serif;
+  --mono: "Maple Mono", "JetBrains Mono", "Fira Code", ui-monospace, monospace;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -40,8 +70,17 @@ body {
 }
 
 /* ---------- Navigation ---------- */
+.site-title {
+  text-align: center;
+  font-size: 1.75rem;
+  font-weight: bold;
+  padding-top: 1.5rem;
+}
+.site-title a { color: var(--fg); text-decoration: none; }
+
 .site-nav {
   display: flex;
+  justify-content: center;
   gap: 1.25rem;
   padding: 1.25rem 0;
   border-bottom: 1px solid var(--border);
