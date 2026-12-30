@@ -1,17 +1,19 @@
 #+title: Library
 #+description: Books I've read or am currently reading.
 
-* Currently reading
+My list of texts (books, essays, etc.) that I have on me. Some of these
+I've finished reading, some I'm still working through, while others are
+meant to serve as constant references or guides (like my Bible). Additionally,
+I keep a list of texts that I don't currently have but plan to read in the future.
+
+* Have
+- Alexander Granin :: /Functional Design and Architecture/
 - Fyodor Dostoevsky :: /The Brothers Karamazov/
 - Plato :: /The Republic/
 - Protopresbyter Michael Pomazansky :: /Orthodox Dogmatic Theology: A Concise Exposition/
-- Alexander Granin :: /Functional Design and Architecture/
+- Thomas Nelson :: /The Orthodox Study Bible (OSB)/
 
-* Want to read
-- St. Athanasius the Great :: /On the Incarnation/
-- Pavel Florensky ::
-  - /Iconostasis/
-  - /The Pillar and Ground of the Truth/
+* Bucket List
 - Christos Yannaras ::
   - /The Freedom of Morality/
   - /Postmodern Metaphysics/
@@ -19,6 +21,7 @@
   - /Nihilism: The Root of the Revolution of the Modern Age/
   - /Orthodoxy and the Religion of the Future/
   - /God's Revelation to the Human Heart/
-
-* Finished reading
-None, I'm a chud procrastinator.
+- Pavel Florensky ::
+  - /Iconostasis/
+  - /The Pillar and Ground of the Truth/
+- St. Athanasius the Great :: /On the Incarnation/
