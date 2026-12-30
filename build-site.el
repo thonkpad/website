@@ -38,7 +38,7 @@
 ;;; Shared fragments
 
 (defvar my/nav
-  (concat "<div class=\"site-title\"><a href=\"/\">Hypostatic Type</a></div>"
+  (concat "<div class=\"site-title\"><a href=\"/\">Hypostatic Link</a></div>"
           "<nav class=\"site-nav\">"
           "<a href=\"/\">Home</a>"
           "<a href=\"/journal/\">Journal</a>"
